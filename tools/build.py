@@ -23,7 +23,7 @@ PLAY_LIVE = True           # Deepdoku ya está publicado en Google Play (False m
 CQ_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.rirofer.culturequestions'
 CQ_PLAY_LIVE = True        # Culture Quizzes ya está en Google Play (la versión nueva es una actualización)
 BR_PLAY_URL = 'https://play.google.com/store/apps/details?id=io.github.rirofer82.boxrally'
-BR_PLAY_LIVE = False       # Box Rally todavía no está publicado: el botón muestra «Muy pronto en Google Play»
+BR_PLAY_LIVE = True        # Box Rally ya está publicado en Google Play (False muestra «Muy pronto en Google Play»)
 UPDATED = {'es': '22 de noviembre de 2026', 'en': '22 November 2026', 'fr': '22 novembre 2026', 'pt': '22 de novembro de 2026'}
 
 UI = {
@@ -64,7 +64,7 @@ HOME = {
                  'en': 'Deliver parcels across town, chase thieves and win races behind the wheel.',
                  'fr': 'Livre des colis en ville, poursuis des voleurs et gagne des courses au volant.',
                  'pt': 'Entregue pacotes pela cidade, persiga ladrões e vença corridas ao volante.'},
-    'br_tag': {'es': 'Carreras · Próximamente', 'en': 'Racing · Coming soon', 'fr': 'Course · Bientôt', 'pt': 'Corrida · Em breve'},
+    'br_tag': {'es': 'Carreras · Disponible', 'en': 'Racing · Available', 'fr': 'Course · Disponible', 'pt': 'Corrida · Disponível'},
 }
 
 # Box Rally (las capturas son horizontales: 1920 × 1080 en la ficha, 960 × 540 aquí)
@@ -296,7 +296,7 @@ page('', HOME['title'], f'''
     <a class="app" href="culture-quizzes/"><img src="culture-quizzes/img/icon.webp" alt="" width="84" height="84">
       <div>{each(lambda l: f'<h3>{CQ["name"][l]}</h3><p>{HOME["cq_short"][l]}</p><span class="tag">{HOME["cq_tag"][l]}</span>')}</div></a>
     <a class="app" href="box-rally/"><img src="box-rally/img/icon.webp" alt="" width="84" height="84">
-      <div><h3>Box Rally</h3>{each(lambda l: f'<p>{HOME["br_short"][l]}</p><span class="tag soon">{HOME["br_tag"][l]}</span>')}</div></a>
+      <div><h3>Box Rally</h3>{each(lambda l: f'<p>{HOME["br_short"][l]}</p><span class="tag">{HOME["br_tag"][l]}</span>')}</div></a>
   </div>
   <div class="contact-box">{each(lambda l: f'<h2>{HOME["more_h"][l]}</h2><p>{HOME["more"][l]}</p>')}<a class="mail" href="mailto:{EMAIL}">{EMAIL}</a></div>
 </main>''', 'RRF-APPS: juegos y utilidades para Android.')
