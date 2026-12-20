@@ -369,9 +369,9 @@ page('culture-quizzes', CQ['title'], f'''
   {each(lambda l: '<div class="shots">' + ''.join(f'<img src="img/{l}-{n}.webp" alt="{CQ["alt_shot"][l]}" width="540" height="960" loading="lazy">' for n in ("1_categories", "2_question", "3_right_answer", "4_result", "5_time_trial", "6_achievements")) + '</div>')}
 </div></main>''', 'Culture Quizzes: juego de preguntas de cultura general para Android.', dark=True)
 
-# Box Rally (mismo diseño que las otras páginas; capturas horizontales)
+# Box Rally (mismo diseño que las otras páginas, con el asfalto y el rojo de la camioneta; capturas horizontales)
 page('box-rally', BR['title'], f'''
-<main class="dd"><div class="wrap">
+<main class="dd br"><div class="wrap">
   <div class="dd-head"><img src="img/icon.webp" alt="" width="88" height="88"><div><h1>Box Rally</h1><p>{span(BR["tag"])}</p></div></div>
   {each(lambda l: f'<img class="feature" src="img/feature-{l}.webp" alt="{BR["alt_feature"][l]}" width="1024" height="500"><div class="cta">{play_button(l, BR_PLAY_URL, BR_PLAY_LIVE)}<a href="../privacy/">{UI["privacy"][l]}</a></div>')}
   <div class="dd-body">

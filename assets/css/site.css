@@ -148,12 +148,13 @@ a.btn:hover{background:#24395f}
 @media (prefers-color-scheme:dark){:root{--sb-thumb-hover:#8ea5ff}}
 .shots{--sb-track:rgba(255,255,255,.08);--sb-thumb:var(--glow);--sb-thumb-hover:#fff}
 .dd{--glow:#5ff2ff}
-::-webkit-scrollbar{width:12px;height:10px}
+::-webkit-scrollbar{width:12px;height:12px}
 ::-webkit-scrollbar-track{background:var(--sb-track);border-radius:999px}
 ::-webkit-scrollbar-thumb{background:var(--sb-thumb);border-radius:999px;border:3px solid var(--sb-track);background-clip:padding-box}
 ::-webkit-scrollbar-thumb:hover{background:var(--sb-thumb-hover);background-clip:padding-box}
 ::-webkit-scrollbar-corner{background:transparent}
-.shots::-webkit-scrollbar-track{margin-inline:6px}
+.shots::-webkit-scrollbar-track{margin-inline:6px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+.shots::-webkit-scrollbar-thumb{background:linear-gradient(90deg,var(--sb-thumb),#fff 160%);border-width:2px;box-shadow:0 0 10px var(--sb-thumb)}
 @supports not selector(::-webkit-scrollbar){
   html{scrollbar-color:var(--sb-thumb) var(--sb-track)}
   .shots{scrollbar-width:thin;scrollbar-color:var(--sb-thumb) var(--sb-track)}
@@ -165,3 +166,10 @@ a.btn:hover{background:#24395f}
 .cq .dd-head p{color:#bcd6ff}
 .cq .rules .n{background:rgba(140,192,255,.15);border-color:rgba(140,192,255,.6)}
 .cq .dd-body p,.cq .dd-body li{color:#d6e2fb}
+
+/* página de Box Rally: asfalto y el rojo de la camioneta */
+.dd.br{--glow:#ff6b3d;background:radial-gradient(120% 80% at 50% 0%,#353a48,#14161c 70%);color:#f6f1ea}
+.br .dd-head img{box-shadow:0 0 24px rgba(255,107,61,.4)}
+.br .dd-head p{color:#ffb38f}
+.br .rules .n{background:rgba(255,107,61,.15);border-color:rgba(255,107,61,.6)}
+.br .dd-body p,.br .dd-body li{color:#ddd6cc}
