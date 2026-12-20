@@ -158,3 +158,10 @@ a.btn:hover{background:#24395f}
   html{scrollbar-color:var(--sb-thumb) var(--sb-track)}
   .shots{scrollbar-width:thin;scrollbar-color:var(--sb-thumb) var(--sb-track)}
 }
+
+/* página de Culture Quizzes: el azul de la app */
+.dd.cq{--glow:#8cc0ff;background:radial-gradient(120% 80% at 50% 0%,#2257e0,#0a1f5c 70%);color:#f2f6ff}
+.cq .dd-head img{box-shadow:0 0 24px rgba(140,192,255,.45)}
+.cq .dd-head p{color:#bcd6ff}
+.cq .rules .n{background:rgba(140,192,255,.15);border-color:rgba(140,192,255,.6)}
+.cq .dd-body p,.cq .dd-body li{color:#d6e2fb}

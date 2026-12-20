@@ -27,6 +27,6 @@ git commit -am "…" && git push
 - **Botones de Google Play:** `PLAY_LIVE` (Deepdoku) y `CQ_PLAY_LIVE` (Culture Quizzes) y `BR_PLAY_LIVE` (Box Rally) están en `True` porque las tres apps ya están publicadas; con `False` el botón muestra «Muy pronto en Google Play». `ST_PLAY_LIVE` (Spark Town) está en `False`: al publicarla, ponlo en `True` y cambia «Muy pronto» por «Disponible» en `HOME['st_tag']`.
 - **Imágenes de Box Rally:** salen de `fastlane/metadata/android/<idioma>/images` del repo express-delivery-game (`npm run store` allí), pasadas a WebP en `box-rally/img/` (capturas a 960 × 540).
 - **Imágenes de Spark Town:** salen de `fastlane/metadata/android/<idioma>/images` del repo spark-town, pasadas a WebP en `spark-town/img/` (capturas a 540 × 960).
-- **Barras de desplazamiento:** propias, al final de `assets/css/site.css` (la de la página en el azul de la marca; la de las capturas en el color de cada juego, `--glow`).
+- **Barras de desplazamiento:** propias, al final de `assets/css/site.css` (la de la página en el azul de la marca; la de las capturas en el color de cada juego, `--glow`). Cada página de juego tiene sus colores: `.dd` (Deepdoku y Box Rally), `.dd.cq` (Culture Quizzes) y `.dd.st` (Spark Town).
 - **Imágenes de Culture Quizzes:** salen de `fastlane/metadata/android/<idioma>/images` del repo culture-quizzes-javascript (`npm run store` allí), pasadas a WebP en `culture-quizzes/img/`.
 - **Cambios en la política:** actualiza `UPDATED` con la fecha.

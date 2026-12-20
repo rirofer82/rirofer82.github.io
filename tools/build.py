@@ -357,9 +357,9 @@ page('deepdoku', DD['title'], f'''
   {each(lambda l: '<div class="shots">' + ''.join(f'<img src="img/{l}-{n}.webp" alt="{DD["alt_shot"][l]}" width="540" height="960" loading="lazy">' for n in ("1_portada", "2_inmersion", "3_partida", "4_victoria", "5_niveles")) + '</div>')}
 </div></main>''', 'Deepdoku: puzzle de lógica de parejas de animales de las profundidades para Android.', dark=True)
 
-# Culture Quizzes (mismo diseño que la página de Deepdoku)
+# Culture Quizzes (mismo diseño que la página de Deepdoku, con el azul de la app)
 page('culture-quizzes', CQ['title'], f'''
-<main class="dd"><div class="wrap">
+<main class="dd cq"><div class="wrap">
   <div class="dd-head"><img src="img/icon.webp" alt="" width="88" height="88">{each(lambda l: f'<div><h1>{CQ["name"][l]}</h1><p>{CQ["tag"][l]}</p></div>')}</div>
   {each(lambda l: f'<img class="feature" src="img/feature-{l}.webp" alt="{CQ["alt_feature"][l]}" width="1024" height="500"><div class="cta">{play_button(l, CQ_PLAY_URL, CQ_PLAY_LIVE)}<a href="../privacy/">{UI["privacy"][l]}</a></div>')}
   <div class="dd-body">
