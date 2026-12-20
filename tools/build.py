@@ -24,7 +24,9 @@ CQ_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.rirofer.culture
 CQ_PLAY_LIVE = True        # Culture Quizzes ya está en Google Play (la versión nueva es una actualización)
 BR_PLAY_URL = 'https://play.google.com/store/apps/details?id=io.github.rirofer82.boxrally'
 BR_PLAY_LIVE = True        # Box Rally ya está publicado en Google Play (False muestra «Muy pronto en Google Play»)
-UPDATED = {'es': '13 de diciembre de 2026', 'en': '13 December 2026', 'fr': '13 décembre 2026', 'pt': '13 de dezembro de 2026'}
+ST_PLAY_URL = 'https://play.google.com/store/apps/details?id=io.github.rirofer82.sparktown'
+ST_PLAY_LIVE = False       # Spark Town aún no está en Google Play: True cuando se publique (y su etiqueta en HOME['st_tag'])
+UPDATED = {'es': '20 de diciembre de 2026', 'en': '20 December 2026', 'fr': '20 décembre 2026', 'pt': '20 de dezembro de 2026'}
 
 UI = {
     'nav_apps': {'es': 'Apps', 'en': 'Apps', 'fr': 'Applis', 'pt': 'Apps'},
@@ -65,6 +67,11 @@ HOME = {
                  'fr': 'Livre des colis en ville, poursuis des voleurs et gagne des courses au volant.',
                  'pt': 'Entregue pacotes pela cidade, persiga ladrões e vença corridas ao volante.'},
     'br_tag': {'es': 'Carreras · Disponible', 'en': 'Racing · Available', 'fr': 'Course · Disponible', 'pt': 'Corrida · Disponível'},
+    'st_short': {'es': 'Puzzle de cables: gira las piezas, lleva la corriente y enciende todas las farolas del pueblo.',
+                 'en': 'Cable puzzle: rotate the pieces, guide the current and light up every lamp in town.',
+                 'fr': 'Puzzle de câbles : fais pivoter les pièces, guide le courant et allume tout le village.',
+                 'pt': 'Quebra-cabeça de cabos: gire as peças, leve a corrente e acenda todos os postes da cidade.'},
+    'st_tag': {'es': 'Puzzle · Muy pronto', 'en': 'Puzzle · Coming soon', 'fr': 'Puzzle · Bientôt', 'pt': 'Quebra-cabeça · Em breve'},
 }
 
 # Box Rally (las capturas son horizontales: 1920 × 1080 en la ficha, 960 × 540 aquí)
@@ -92,6 +99,33 @@ BR = {
     'alt_feature': {'es': 'Una camioneta roja derrapa por la ciudad perseguida por una furgoneta, con el título Box Rally', 'en': 'A red pickup drifts through the city chased by a van, with the Box Rally title',
                     'fr': 'Un pick-up rouge dérape en ville, poursuivi par un fourgon, avec le titre Box Rally', 'pt': 'Uma picape vermelha derrapa pela cidade perseguida por uma van, com o título Box Rally'},
     'alt_shot': {'es': 'Captura de Box Rally', 'en': 'Box Rally screenshot', 'fr': 'Capture d\'écran de Box Rally', 'pt': 'Captura de tela do Box Rally'},
+}
+
+# Spark Town (textos sacados de su ficha de Google Play, repo spark-town)
+ST = {
+    'title': {'es': 'Spark Town: cables y luces', 'en': 'Spark Town: Cables & Lights', 'fr': 'Spark Town : câbles et lampes', 'pt': 'Spark Town: cabos e luzes'},
+    'tag': {'es': 'Cables y luces', 'en': 'Cables & lights', 'fr': 'Câbles et lampes', 'pt': 'Cabos e luzes'},
+    'lead': {'es': 'Se ha ido la luz en Spark Town. Gira los cables, lleva la corriente desde la central y enciende todas las farolas del pueblo, barrio a barrio.',
+             'en': 'The power has gone out in Spark Town. Rotate the cables, carry the current from the power station and light up every lamp in town, one district at a time.',
+             'fr': 'Il y a une panne de courant à Spark Town. Fais pivoter les câbles, amène le courant depuis la centrale et allume tous les lampadaires du village, quartier par quartier.',
+             'pt': 'Acabou a luz em Spark Town. Gire os cabos, leve a corrente desde a usina e acenda todos os postes da cidade, bairro por bairro.'},
+    'rules_h': {'es': 'Cómo se juega', 'en': 'How to play', 'fr': 'Comment jouer', 'pt': 'Como jogar'},
+    'rules': {
+        'es': ['<b>Toca un cable</b> para girarlo.', 'La corriente sale de la central y <b>solo pasa si los cables encajan</b>.', 'Enciende <b>todas las farolas</b> antes de quedarte sin movimientos.', 'Termina con pocos giros para conseguir las <b>tres estrellas</b>.'],
+        'en': ['<b>Tap a cable</b> to rotate it.', 'The current flows out of the power station and <b>only passes when the cables line up</b>.', 'Light up <b>every lamp</b> before you run out of moves.', 'Finish in few turns to earn all <b>three stars</b>.'],
+        'fr': ['<b>Touche un câble</b> pour le faire pivoter.', 'Le courant part de la centrale et <b>ne passe que si les câbles se rejoignent</b>.', 'Allume <b>tous les lampadaires</b> avant d\'être à court de coups.', 'Termine en peu de rotations pour gagner les <b>trois étoiles</b>.'],
+        'pt': ['<b>Toque em um cabo</b> para girá-lo.', 'A corrente sai da usina e <b>só passa quando os cabos se encaixam</b>.', 'Acenda <b>todos os postes</b> antes de ficar sem movimentos.', 'Termine com poucos giros para ganhar as <b>três estrelas</b>.'],
+    },
+    'more_h': {'es': 'Cinco barrios, 50 niveles', 'en': 'Five districts, 50 levels', 'fr': 'Cinq quartiers, 50 niveaux', 'pt': 'Cinco bairros, 50 fases'},
+    'more': {
+        'es': ['La Plaza, el Mercado, el Puerto, el Castillo y la Feria; cada barrio termina con un nivel jefe y se ilumina en el mapa.', 'Mercado: piezas atornilladas y engranajes gemelos que giran juntos.', 'Puerto: puentes en cruz y de esquinas, y niveles con niebla.', 'Castillo: centrales roja y azul; si se mezclan, cortocircuito. Y farolas moradas que necesitan las dos.', 'Feria: engranajes desfasados e inversos, y niebla total.', 'Tutorial guiado, una ayuda gratis en cada nivel y funciona sin conexión.', 'En español, inglés, francés y portugués.'],
+        'en': ['The Square, the Market, the Harbour, the Castle and the Fair; each district ends with a boss level and lights up on the map.', 'Market: bolted pieces and twin gears that turn together.', 'Harbour: cross and corner bridges, plus foggy levels.', 'Castle: red and blue power stations; if they mix, short circuit! Plus purple lamps that need both.', 'Fair: offset and reverse gears, and thick fog.', 'Guided tutorial, one free help per level, and it works offline.', 'In English, Spanish, French and Portuguese.'],
+        'fr': ['La Place, le Marché, le Port, le Château et la Fête foraine ; chaque quartier se termine par un niveau boss et s\'illumine sur la carte.', 'Marché : des pièces vissées et des engrenages jumeaux qui tournent ensemble.', 'Port : des ponts en croix et d\'angle, et des niveaux dans le brouillard.', 'Château : centrales rouge et bleue ; si elles se mélangent, court-circuit ! Et des lampadaires violets qui ont besoin des deux.', 'Fête foraine : des engrenages décalés et inversés, et un brouillard épais.', 'Tutoriel guidé, une aide gratuite par niveau, et le jeu fonctionne hors connexion.', 'En français, anglais, espagnol et portugais.'],
+        'pt': ['A Praça, o Mercado, o Porto, o Castelo e a Feira; cada bairro termina com uma fase chefe e se ilumina no mapa.', 'Mercado: peças parafusadas e engrenagens gêmeas que giram juntas.', 'Porto: pontes em cruz e de cantos, e fases com neblina.', 'Castelo: usinas vermelha e azul; se elas se misturarem, curto-circuito! E postes roxos que precisam das duas.', 'Feira: engrenagens defasadas e invertidas, e neblina total.', 'Tutorial guiado, uma ajuda grátis por fase e funciona sem internet.', 'Em português, inglês, espanhol e francês.'],
+    },
+    'alt_feature': {'es': 'Un pueblo de noche con farolas encendidas y cables de luz, con el título Spark Town', 'en': 'A town at night with glowing street lamps and power cables, with the Spark Town title',
+                    'fr': 'Un village la nuit avec des lampadaires allumés et des câbles électriques, avec le titre Spark Town', 'pt': 'Uma cidade à noite com postes acesos e cabos de luz, com o título Spark Town'},
+    'alt_shot': {'es': 'Captura de Spark Town', 'en': 'Spark Town screenshot', 'fr': 'Capture d\'écran de Spark Town', 'pt': 'Captura de tela do Spark Town'},
 }
 
 # Culture Quizzes (en cada idioma tiene el nombre de la app en ese idioma)
@@ -149,7 +183,7 @@ DD = {
 }
 
 # Apps a las que se aplica la política (añade aquí cada app nueva)
-APPS = ['Deepdoku', 'Culture Quizzes', 'Box Rally']
+APPS = ['Deepdoku', 'Culture Quizzes', 'Box Rally', 'Spark Town']
 
 # Política de privacidad común a todas las apps: (título de sección, HTML) por idioma
 def _apps(l):
@@ -305,6 +339,8 @@ page('', HOME['title'], f'''
       <div>{each(lambda l: f'<h3>{CQ["name"][l]}</h3><p>{HOME["cq_short"][l]}</p><span class="tag">{HOME["cq_tag"][l]}</span>')}</div></a>
     <a class="app" href="box-rally/"><img src="box-rally/img/icon.webp" alt="" width="84" height="84">
       <div><h3>Box Rally</h3>{each(lambda l: f'<p>{HOME["br_short"][l]}</p><span class="tag">{HOME["br_tag"][l]}</span>')}</div></a>
+    <a class="app" href="spark-town/"><img src="spark-town/img/icon.webp" alt="" width="84" height="84">
+      <div><h3>Spark Town</h3>{each(lambda l: f'<p>{HOME["st_short"][l]}</p><span class="tag{"" if ST_PLAY_LIVE else " soon"}">{HOME["st_tag"][l]}</span>')}</div></a>
   </div>
   <div class="contact-box">{each(lambda l: f'<h2>{HOME["more_h"][l]}</h2><p>{HOME["more"][l]}</p>')}<a class="mail" href="mailto:{EMAIL}">{EMAIL}</a></div>
 </main>''', 'RRF-APPS: juegos y utilidades para Android.')
@@ -344,6 +380,18 @@ page('box-rally', BR['title'], f'''
   </div>
   {each(lambda l: '<div class="shots wide">' + ''.join(f'<img src="img/{l}-{n}.webp" alt="{BR["alt_shot"][l]}" width="960" height="540" loading="lazy">' for n in ("1_menu", "2_tablon", "3_reparto", "4_carrera", "5_persecucion", "6_circuito", "7_historia", "8_taller")) + '</div>')}
 </div></main>''', 'Box Rally: juego de repartos y carreras en coche por la ciudad para Android.', dark=True)
+
+# Spark Town (mismo diseño que Deepdoku, con los colores del pueblo de noche)
+page('spark-town', ST['title'], f'''
+<main class="dd st"><div class="wrap">
+  <div class="dd-head"><img src="img/icon.webp" alt="" width="88" height="88"><div><h1>Spark Town</h1><p>{span(ST["tag"])}</p></div></div>
+  {each(lambda l: f'<img class="feature" src="img/feature-{l}.webp" alt="{ST["alt_feature"][l]}" width="1024" height="500"><div class="cta">{play_button(l, ST_PLAY_URL, ST_PLAY_LIVE)}<a href="../privacy/">{UI["privacy"][l]}</a></div>')}
+  <div class="dd-body">
+    {each(lambda l: f'<p>{ST["lead"][l]}</p><h2>{ST["rules_h"][l]}</h2><ul class="rules">' + ''.join(f'<li><span class="n">{i + 1}</span><span>{r}</span></li>' for i, r in enumerate(ST["rules"][l])) + '</ul>')}
+    {each(lambda l: f'<h2>{ST["more_h"][l]}</h2><ul>' + ''.join(f'<li>{x}</li>' for x in ST["more"][l]) + '</ul>')}
+  </div>
+  {each(lambda l: '<div class="shots">' + ''.join(f'<img src="img/{l}-{n}.webp" alt="{ST["alt_shot"][l]}" width="540" height="960" loading="lazy">' for n in ("1_portada", "2_mapa", "3_tutorial", "4_mercado", "5_victoria")) + '</div>')}
+</div></main>''', 'Spark Town: puzzle de cables para encender las farolas de un pueblo, para Android.', dark=True)
 
 # política de privacidad
 def policy(l):

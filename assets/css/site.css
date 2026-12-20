@@ -135,3 +135,26 @@ a.btn:hover{background:#24395f}
 }
 .shots.wide img{width:min(440px,82vw);aspect-ratio:16/9}
 .tag.soon{opacity:.85}
+
+/* página de Spark Town: el azul noche y el dorado de las farolas */
+.dd.st{--glow:#ffc94d;background:radial-gradient(120% 80% at 50% 0%,#2b2466,#0d1233 70%);color:#fff6e3}
+.st .dd-head img{box-shadow:0 0 24px rgba(255,201,77,.4)}
+.st .dd-head p{color:#ffd98a}
+.st .rules .n{background:rgba(255,201,77,.15);border-color:rgba(255,201,77,.6)}
+.st .dd-body p,.st .dd-body li{color:#e6dcc8}
+
+/* barras de desplazamiento propias: la de la página (vertical) y la de las capturas (horizontal) */
+:root{--sb-track:var(--bg-soft);--sb-thumb:var(--brand);--sb-thumb-hover:#1a3fd6}
+@media (prefers-color-scheme:dark){:root{--sb-thumb-hover:#8ea5ff}}
+.shots{--sb-track:rgba(255,255,255,.08);--sb-thumb:var(--glow);--sb-thumb-hover:#fff}
+.dd{--glow:#5ff2ff}
+::-webkit-scrollbar{width:12px;height:10px}
+::-webkit-scrollbar-track{background:var(--sb-track);border-radius:999px}
+::-webkit-scrollbar-thumb{background:var(--sb-thumb);border-radius:999px;border:3px solid var(--sb-track);background-clip:padding-box}
+::-webkit-scrollbar-thumb:hover{background:var(--sb-thumb-hover);background-clip:padding-box}
+::-webkit-scrollbar-corner{background:transparent}
+.shots::-webkit-scrollbar-track{margin-inline:6px}
+@supports not selector(::-webkit-scrollbar){
+  html{scrollbar-color:var(--sb-thumb) var(--sb-track)}
+  .shots{scrollbar-width:thin;scrollbar-color:var(--sb-thumb) var(--sb-track)}
+}
