@@ -103,7 +103,7 @@ BR = {
 
 # Spark Town (textos sacados de su ficha de Google Play, repo spark-town)
 ST = {
-    'title': {'es': 'Spark Town: cables y luces', 'en': 'Spark Town: Cables & Lights', 'fr': 'Spark Town : câbles et lampes', 'pt': 'Spark Town: cabos e luzes'},
+    'title': {'es': 'Spark Town: Puzzle de cables', 'en': 'Spark Town: Cable Puzzle', 'fr': 'Spark Town : Puzzle de câbles', 'pt': 'Spark Town: Puzzle de cabos'},
     'tag': {'es': 'Cables y luces', 'en': 'Cables & lights', 'fr': 'Câbles et lampes', 'pt': 'Cabos e luzes'},
     'lead': {'es': 'Se ha ido la luz en Spark Town. Gira los cables, lleva la corriente desde la central y enciende todas las farolas del pueblo, barrio a barrio.',
              'en': 'The power has gone out in Spark Town. Rotate the cables, carry the current from the power station and light up every lamp in town, one district at a time.',
