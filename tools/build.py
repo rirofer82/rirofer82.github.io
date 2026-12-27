@@ -25,7 +25,7 @@ CQ_PLAY_LIVE = True        # Culture Quizzes ya está en Google Play (la versió
 BR_PLAY_URL = 'https://play.google.com/store/apps/details?id=io.github.rirofer82.boxrally'
 BR_PLAY_LIVE = True        # Box Rally ya está publicado en Google Play (False muestra «Muy pronto en Google Play»)
 ST_PLAY_URL = 'https://play.google.com/store/apps/details?id=io.github.rirofer82.sparktown'
-ST_PLAY_LIVE = False       # Spark Town aún no está en Google Play: True cuando se publique (y su etiqueta en HOME['st_tag'])
+ST_PLAY_LIVE = True        # Spark Town ya está publicado en Google Play (False muestra «Muy pronto en Google Play»)
 UPDATED = {'es': '25 de diciembre de 2026', 'en': '25 December 2026', 'fr': '25 décembre 2026', 'pt': '25 de dezembro de 2026'}
 
 UI = {
@@ -71,7 +71,7 @@ HOME = {
                  'en': 'Cable puzzle: rotate the pieces, guide the current and light up every lamp in town.',
                  'fr': 'Puzzle de câbles : fais pivoter les pièces, guide le courant et allume tout le village.',
                  'pt': 'Quebra-cabeça de cabos: gire as peças, leve a corrente e acenda todos os postes da cidade.'},
-    'st_tag': {'es': 'Puzzle · Muy pronto', 'en': 'Puzzle · Coming soon', 'fr': 'Puzzle · Bientôt', 'pt': 'Quebra-cabeça · Em breve'},
+    'st_tag': {'es': 'Puzzle · Disponible', 'en': 'Puzzle · Available', 'fr': 'Puzzle · Disponible', 'pt': 'Quebra-cabeça · Disponível'},
 }
 
 # Box Rally (las capturas son horizontales: 1920 × 1080 en la ficha, 960 × 540 aquí)
